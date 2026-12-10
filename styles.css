@@ -100,3 +100,10 @@ footer { display: flex; justify-content: space-between; gap: 16px; padding: 28px
   .support, footer { align-items: flex-start; flex-direction: column; }
   .support { padding: 28px; }
 }
+
+/* Keep policy links and deletion instructions readable on small screens. */
+.policy-page a { overflow-wrap: anywhere; }
+.policy-page li { margin-bottom: .8rem; color: #354555; font-size: 1.05rem; }
+.policy-page .primary-action { background: var(--teal-dark); color: #fff; }
+footer { flex-wrap: wrap; }
+a:focus-visible { outline: 3px solid var(--teal-dark); outline-offset: 4px; }
