@@ -69,6 +69,7 @@ footer {
 h1, h2 { margin: 0; color: var(--ink); line-height: 1.08; }
 .hero h1 { color: #fff; font-size: clamp(3.2rem, 8vw, 6.2rem); }
 .hero-copy { max-width: 540px; margin: 18px 0 30px; font-size: 1.25rem; }
+.hero-credit { display: block; margin-top: 12px; color: rgba(255, 255, 255, .84); font-size: .75em; line-height: 1.45; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .primary-action, .secondary-action { display: inline-flex; align-items: center; min-height: 52px; padding: 13px 18px; border-radius: 8px; font-weight: 800; text-decoration: none; }
 .primary-action { color: #fff; background: var(--teal); }
